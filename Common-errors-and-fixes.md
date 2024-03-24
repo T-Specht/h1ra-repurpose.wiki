@@ -4,7 +4,7 @@ This is a collection of common errors encountered during installation and usage 
 
 This most likely occurs when running `docker compose up -d`.
 
-**Fix**: `docker network create web`
+**Fix**: Run `docker network create web` to create the network manually and then try to start the application with `docker compose up -d` again.
 
 ## Dashboard: "No configured service found!"
 

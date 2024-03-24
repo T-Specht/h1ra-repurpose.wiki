@@ -14,7 +14,7 @@ Try rebuild the dashboard configuration and restarting the dashboard with:
 
 ## Jupyter Notebook fails during installation of components
 
-Are you using an Apple Mac with an Apple Silicon processor (e.g. M1, M2, M3)? If so, try to edit the following section in the docker-compose.yml file like this:
+Are you using an Apple Mac with an Apple Silicon processor (e.g. M1, M2, M3)? If so, try to edit the following section in the docker-compose.yml file like this. Make sure that the indentation stays consistent.
 
 ```yml
   jupyter:
